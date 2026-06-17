@@ -1,0 +1,1 @@
+# GitPilot Releases\n\nBinary releases for [GitPilot](https://gitpilot.run).\n\n## Install\n\n```bash\n# macOS / Linux\ncurl -fsSL https://gitpilot.run/install.sh | sh\n\n# Windows\nirm https://gitpilot.run/install.ps1 | iex\n```
